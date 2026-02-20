@@ -71,13 +71,13 @@ res.send(`
 
 body{
     font-family: Arial;
-    background-color: #0f172a;
+    background-color: #ffffff;
     color: white;
     padding: 20px;
 }
 
 h1{
-    color: #38bdf8;
+    color: #1e293b;
 }
 
 table{
@@ -88,7 +88,7 @@ table{
 
 th, td{
     padding: 10px;
-    border: 1px solid #334155;
+    border: 1px solid #787d84;
     text-align: center;
 }
 
@@ -109,7 +109,7 @@ th{
 .metrics{
     margin-top: 20px;
     padding: 15px;
-    background-color: #1e293b;
+    background-color: #535a65;
 }
 
 </style>
